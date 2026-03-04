@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "Focus next KSM cycle on: financial-intelligence",
+    "Increase ECAN spreading rate if focus ratio < 0.3",
+    "Add Gmail and QBO sources for richer episodic memory",
+    "Deploy additional FlareCog workers for distributed processing"
+  ],
+  "optimization_targets": {
+    "ecan_spreading_rate": 0.35,
+    "moses_generations": 50,
+    "ceo_iterations": 150
+  },
+  "next_cycle_priority": "financial-intelligence"
+}

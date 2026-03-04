@@ -1,0 +1,46 @@
+{
+  "stage": 1,
+  "name": "enterprise_assessment",
+  "started": "2026-03-04T04:33:44.443397+00:00",
+  "orgs": [
+    {
+      "name": "RegimA-Zone",
+      "repos": 28
+    },
+    {
+      "name": "9cog",
+      "repos": 207
+    },
+    {
+      "name": "e9-o9",
+      "repos": 20
+    },
+    {
+      "name": "ReZorg",
+      "repos": 34
+    }
+  ],
+  "total_repos": 289,
+  "sub_skills": {
+    "financial-intelligence": 1.0,
+    "infrastructure-management": 1.0,
+    "cognitive-architecture": 1.0,
+    "skincare-domain": 1.0,
+    "legal-compliance": 1.0,
+    "supply-chain": 1.0,
+    "digital-presence": 1.0,
+    "human-capital": 1.0,
+    "customer-relations": 1.0,
+    "research-development": 1.0,
+    "data-governance": 1.0,
+    "security-operations": 1.0,
+    "strategic-planning": 1.0
+  },
+  "weakest_centre": {
+    "name": "financial-intelligence",
+    "health": 1.0,
+    "recommendation": "Focus KSM cycle on strengthening financial-intelligence"
+  },
+  "valid": true,
+  "completed": "2026-03-04T04:34:16.040525+00:00"
+}

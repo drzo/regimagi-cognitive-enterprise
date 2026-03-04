@@ -1,0 +1,47 @@
+{
+  "stage": 2,
+  "name": "orgself_fabric",
+  "started": "2026-03-04T04:34:16.041162+00:00",
+  "memory_loaded": false,
+  "topology_provisioned": true,
+  "flarecog_deployed": true,
+  "cognitive_synergy": {
+    "ecan_active": true,
+    "pln_inferences": 0,
+    "patterns_found": 6
+  },
+  "iteration_count": 0,
+  "auth_status": {
+    "cloudflare": true,
+    "entra_id": true,
+    "github": true
+  },
+  "tenants": [
+    {
+      "name": "RegimA SA",
+      "domain": "regima.com",
+      "type": "production"
+    },
+    {
+      "name": "ReZonAi",
+      "domain": "rzo.ai",
+      "type": "cognitive"
+    },
+    {
+      "name": "RegimA Zone Portal",
+      "domain": "regimazone.org",
+      "type": "portal"
+    }
+  ],
+  "worker_count": 0,
+  "seeded_concepts": [
+    "RegimA-Enterprise",
+    "Skincare-Domain",
+    "Financial-Health",
+    "Infrastructure-State",
+    "Cognitive-Architecture",
+    "Supply-Chain"
+  ],
+  "valid": true,
+  "completed": "2026-03-04T04:34:31.058178+00:00"
+}

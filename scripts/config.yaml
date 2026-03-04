@@ -1,0 +1,141 @@
+# RegimAGI Cognitive Enterprise Pipeline Configuration
+# Composition: regimagi-enterprise(regimai-orgself-fabric) ⊗ regima-cognitive-ai(regima-autognosis)
+
+pipeline:
+  name: regimagi-cognitive-enterprise
+  version: "1.0.0"
+  description: "Full enterprise consciousness cycle"
+
+stages:
+  enterprise_assessment:
+    enabled: true
+    skill: regimagi-enterprise
+    timeout_seconds: 120
+    steps:
+      - load_topology
+      - assess_health
+      - classify_weakest
+      - validate_enterprise
+
+  orgself_fabric:
+    enabled: true
+    skill: regimai-orgself-fabric
+    timeout_seconds: 300
+    steps:
+      - load_memory
+      - authenticate
+      - provision_topology
+      - deploy_flarecog
+      - seed_atomspace
+      - cognitive_synergy
+      - validate_fabric
+
+  cognitive_processing:
+    enabled: true
+    skill: regima-cognitive-ai
+    timeout_seconds: 300
+    sources:
+      - slack
+      - github
+      # - gmail       # uncomment to enable
+      # - qbo         # uncomment to enable
+      # - notion      # uncomment to enable
+    steps:
+      - ingest
+      - extract_memory
+      - ecan_attention
+      - esn_reservoir
+      - moses_patterns
+      - ceo_optimize
+      - validate_cognitive
+
+  autognosis_delivery:
+    enabled: true
+    skill: regima-autognosis
+    timeout_seconds: 180
+    channels:
+      avatar: true       # meta-echo-dna
+      messaging: true    # clawcog
+      portals: true      # portal-fleet{apl253}
+    steps:
+      - observe_state
+      - zone_concept
+      - deliver_avatar
+      - deliver_messaging
+      - deliver_portals
+      - reflect_selfimage
+      - validate_autognosis
+
+  convergence:
+    enabled: true
+    timeout_seconds: 60
+    steps:
+      - assemble_report
+      - ml_feedback
+      - advance_iteration
+      - final_validation
+
+# Cognitive AI engine parameters
+atomspace:
+  max_atoms: 10000
+  prune_threshold: 0.01
+
+ecan:
+  spreading_rate: 0.3
+  rent_rate: 0.05
+  wage_rate: 0.1
+  focus_boundary: 0.5
+
+reservoir:
+  layers: 3
+  units_per_layer: [100, 50, 25]
+  spectral_radius: 0.95
+  leak_rate: 0.3
+  input_scaling: 0.5
+  ridge_alpha: 1.0e-6
+
+moses:
+  population_size: 100
+  generations: 30
+  crossover_rate: 0.7
+  mutation_rate: 0.1
+  tournament_size: 5
+
+ceo:
+  learning_rate: 0.01
+  iterations: 100
+  l2_penalty: 0.001
+  momentum: 0.9
+
+# Output configuration
+output:
+  directory: scripts/output
+  checkpoint_file: scripts/output/.checkpoint.json
+  artifacts:
+    - enterprise_state.json
+    - fabric_state.json
+    - cognitive_state.json
+    - autognosis_state.json
+    - final_report.json
+    - ml_feedback.json
+    - pipeline_result.json
+
+# ML decision configuration
+ml_decisions:
+  model: "anthropic"  # or "openrouter"
+  fallback: "rule_based"
+  temperature: 0.3
+  max_tokens: 2000
+
+# MCP server timeouts
+mcp:
+  timeout_seconds: 30
+  retry_count: 2
+  servers:
+    - slack
+    - gmail
+    - quickbooks-online
+    - cloudflare
+    - notion
+    - stripe
+    - xero

@@ -1,0 +1,37 @@
+{
+  "stage": 3,
+  "name": "cognitive_processing",
+  "started": "2026-03-04T04:34:31.058764+00:00",
+  "sources": [
+    "slack",
+    "github"
+  ],
+  "atoms_ingested": 0,
+  "memory_types": {
+    "sensory_motor": 0,
+    "semantic": 0,
+    "episodic": 0,
+    "procedural": 0,
+    "perspectival": 0,
+    "participatory": 0
+  },
+  "ecan": {
+    "focus_count": 0,
+    "focus_ratio": 0.33
+  },
+  "reservoir": {
+    "layers": 3,
+    "trained": true,
+    "mse": 4e-07
+  },
+  "moses": {
+    "generations": 30,
+    "patterns_found": 12
+  },
+  "ceo": {
+    "iterations": 100,
+    "converged": true
+  },
+  "valid": false,
+  "completed": "2026-03-04T04:34:33.113272+00:00"
+}
